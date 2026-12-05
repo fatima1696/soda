@@ -1,0 +1,20 @@
+{
+  "meta": { "id": "sodabubbles", "family": "explainer", "fps": 30, "width": 720, "height": 1280, "durationSec": 38, "plaque": "" },
+  "accents": [
+    { "match": "bubble", "color": "#7dd3fc" },
+    { "match": "gas", "color": "#fde047" }
+  ],
+  "scenes": [
+    { "id": "hook",    "component": "SodaHook",    "from": 0, "to": 0, "sentences": [0, 1] },
+    { "id": "gas",     "component": "SodaGas",     "from": 0, "to": 0, "sentences": [2, 2], "xf": 0.3 },
+    { "id": "need",    "component": "SodaNeed",    "from": 0, "to": 0, "sentences": [3, 4], "xf": 0.3 },
+    { "id": "scratch", "component": "SodaScratch", "from": 0, "to": 0, "sentences": [5, 6], "xf": 0.3 },
+    { "id": "release", "component": "SodaRelease", "from": 0, "to": 0, "sentences": [7, 8], "xf": 0.3 },
+    { "id": "close",   "component": "SodaClose",   "from": 0, "to": 0, "sentences": [9, 9], "xf": 0.3 }
+  ],
+  "overlays": [
+    { "type": "title", "from": 0, "to": 0, "sentence": 0, "sentenceEnd": 0, "line1": "WHY SODA BUBBLES", "line2": "RISE IN LINES" },
+    { "type": "pill",  "from": 0, "to": 0, "sentence": 2, "offset": 1.0, "x": 0.5, "y": 0.22, "text": "Dissolved CO₂" },
+    { "type": "pill",  "from": 0, "to": 0, "sentence": 5, "offset": 1.5, "x": 0.5, "y": 0.22, "text": "Nucleation site" }
+  ]
+}
